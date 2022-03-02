@@ -1,12 +1,12 @@
-## Contents
+# Contents
 Link to sections in this page
 
-## Setting up GitHub
+# Setting up GitHub
 * [Getting started with GitHub](https://docs.github.com/en/get-started)
 * [GitHub Training Mannual](https://githubtraining.github.io/training-manual/#/01_getting_ready_for_class)
 * [GitHub Guides (Walk through of GitHub functionality)](https://docs.github.com/en)
 
-## Setting up your code environment 
+# Setting up your code environment 
 Depending on which challenge you are tackling, you may different specialised tools, but there is a core set of tools for dealing with Meteorological data that is likely to be needed by all groups. The easiest way to install these is through conda. The Met Office Data Science Community of Practice has a conda requirements file that contains the most commonly needed files, so setting upo this environment on your platform is the easiest way to get started.
 
 To use the file to setup the environment, run the following command:
