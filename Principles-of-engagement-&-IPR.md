@@ -1,0 +1,1 @@
+The Met Office Climate Data Challenge seeks to bring together individuals from different backgrounds to explore how UKCP and other climate data could be used to improve the UK’s resilience in a changing climate.
