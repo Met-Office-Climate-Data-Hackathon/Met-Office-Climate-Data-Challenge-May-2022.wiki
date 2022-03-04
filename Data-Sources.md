@@ -26,10 +26,12 @@ If you're an application developer and wish to see the UKCP User Interface in ac
 You can find information on how to access the UKCP datasets in [Guidance on Data Availability, Access and Formats](https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/ukcp/ukcp18-guidance-data-availability-access-and-formats.pdf). In summary, there a four ways to gain access to the data and require registration:
 1. Through [UKCP User Interface](https://ukclimateprojections-ui.metoffice.gov.uk/ui/home) (for datasets over the UK only). You will need to register with the UKCP User Interface (click "Sign Up"). Note that you can also directly access the User Interface Web Processing Service too through the [UKCP UI API client](https://github.com/ukcp-data/ukcp-api-client) described on the UKCP UI help pages [here](https://ukclimateprojections-ui.metoffice.gov.uk/help/api).
 2. Through the CEDA Archive via
-**JASMIN**. If you're a university or UK Research Council researcher, you can 
+* **JASMIN**. If you're a university or UK Research Council researcher, you can 
     access the datasets directly in JASMIN. You will need an account or [register 
     for one](https://help.jasmin.ac.uk/article/4435-get-a-jasmin-account). 
-**CEDA Catalogue**. You can peruse and download datasets through the [CEDA Catalogue](https://catalogue.ceda.ac.uk/) via direct download from the web page.**FTP**. You can find datasets at ftp://ftp.ceda.ac.uk/ (see [CEDA help pages](https://help.ceda.ac.uk/article/280-ftp) for details). iv.  **OpenDAP API**. Details are on the [STFC-CEDA web pages](https://help.ceda.ac.uk/article/4442-ceda-opendap-scripted-interactions).
+* **CEDA Catalogue**. You can peruse and download datasets through the [CEDA Catalogue](https://catalogue.ceda.ac.uk/) via direct download from the web page.
+* **FTP**. You can find datasets at ftp://ftp.ceda.ac.uk/ (see [CEDA help pages](https://help.ceda.ac.uk/article/280-ftp) for details). 
+* **OpenDAP API**. Details are on the [STFC-CEDA web pages](https://help.ceda.ac.uk/article/4442-ceda-opendap-scripted-interactions).
 
 In summary, the following information is available:
 
