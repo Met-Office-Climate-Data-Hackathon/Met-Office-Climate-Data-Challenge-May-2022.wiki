@@ -33,8 +33,9 @@ iv. **OpenDAP API**. Details are on the [STFC-CEDA web pages](https://help.ceda.
 
 In summary, the following information is available:
 
-|Dataset Name|	Description|	Link to CEDA Archive Record|
-HadUK-Grid	Observations for the UK up to 2019	HadUK-Grid at 5km
-UKCP Probabilistic Projections	Climate projections for the UK	Probabilistic Projections at 25km
-UKCP Global, Regional, Local and Derived	Climate model output from Met Office Hadley Centre climate models as well as data from other international climate modelling centres	UKCP Global (60km), UKCP Regional (12km), UKCP Local (2.2km), Derived Projections
-UKCP Marine Projections	Sea level rise and storm surge projections around the UK coast for the 21st Century	Time-mean sea level projections
+| **Dataset Name**                        | **Description**                                                                                                                          | **Link to CEDA Archive Record**                                                     |
+|-----------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
+| HadUK-Grid                              | Observations for the UK up to 2019                                                                                                       | [HadUK-Grid at 5km]                                                                 |
+| UKCP Probabilistic Projections          | Climate projections for the UK                                                                                                           | [Probabilistic Projections at 25km]                                                 |
+| UKCP Global Regional, Local and Derived | Climate model output from the Met Office Hadley Centre climate models as well as data from other international climate modelling centres | [UKCP Global (60km), UKCP Regional (12km), UKCP Local (2.2km), Derived Projections] |
+| UKCP Marine Projections                 | Sea level rise and storm surge projections around the UK coast for the 21st Century                                                      | [Time-mean sea level projections]                                                   |
