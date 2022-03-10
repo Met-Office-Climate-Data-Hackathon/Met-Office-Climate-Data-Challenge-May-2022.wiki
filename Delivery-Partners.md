@@ -8,7 +8,7 @@
 
 <img src="https://github.com/Met-Office-Climate-Data-Hackathon/Met-Office-Climate-Data-Challenge-May-2022/blob/2a17f7805f59a1bbd21d0e55f90a292720463de3/wiki_images/MOJ.jpg" height="75" />
 
-<img src="https://github.com/Met-Office-Climate-Data-Hackathon/Met-Office-Climate-Data-Challenge-May-2022/blob/cdf99abc4404c666e248631c7d0cdfaeca4e8b87/wiki_images/UCL%20logo.png" height="75" />
+<img src="https://github.com/Met-Office-Climate-Data-Hackathon/Met-Office-Climate-Data-Challenge-May-2022/blob/016d5e690a3e53c3753a9900f8084fe73fb81594/wiki_images/UCL.png" height="75" />
 
 <img src="https://github.com/Met-Office-Climate-Data-Hackathon/Met-Office-Climate-Data-Challenge-May-2022/blob/cdf99abc4404c666e248631c7d0cdfaeca4e8b87/wiki_images/UOB%20logo.jpg" height="75" />
 
