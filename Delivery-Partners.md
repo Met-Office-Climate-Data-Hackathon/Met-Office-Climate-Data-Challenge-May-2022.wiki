@@ -1,4 +1,3 @@
-**MUST Make images same size and clarity**
 
 
 
