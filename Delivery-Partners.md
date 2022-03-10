@@ -1,4 +1,4 @@
-<img src="https://github.com/Met-Office-Climate-Data-Hackathon/Met-Office-Climate-Data-Challenge-May-2022/blob/e1a96e1c619a8c0fff0bc9f5cc618d4b8b0601f2/wiki_images/MO.png" height="75" />
+[<img src="https://github.com/Met-Office-Climate-Data-Hackathon/Met-Office-Climate-Data-Challenge-May-2022/blob/e1a96e1c619a8c0fff0bc9f5cc618d4b8b0601f2/wiki_images/MO.png" height="75" />](www.metoffice.gov.uk)
 
 # Challenge Setters
 
