@@ -15,3 +15,5 @@ Attendance at the Climate Data Challenge will be open to all Met Office staff an
 * Any resulting IP created during the Climate Data Challenge will reflect the contribution of the parties.
 * The Met Office may select outputs from the Climate Data Challenge and invite participants to develop these further.
 * The appropriate agreements will be put in place should any outputs be taken forward.
+
+_We are keen that people are able to share their experiences of the Climate Data Challenge, for example on social media whether this be through LinkedIn or Twitter. Whilst all the data used during the event is likely to be in the public domain, please be aware of the potentially sensitive nature of the challenges. We ask that participants be mindful of this and refrain from posting results until we have had clearance from those organisations who have set the challenges._
