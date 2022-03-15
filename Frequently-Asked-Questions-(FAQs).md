@@ -6,7 +6,7 @@ Hackathons have become a popular way over the past decade for groups of people f
 2. **What is our target audience?**
 
 * Science, technology, engineering, industry and other collaborators who will have valuable contributions to the climate data challenge
-* Policy and decision makers who would benefit from understanding of what new tools and approaches could be achieved
+* Policy and decision makers who would benefit from understanding of what new tools and approaches could achieve
 * Influencers, wider citizenry and the media
 
 
