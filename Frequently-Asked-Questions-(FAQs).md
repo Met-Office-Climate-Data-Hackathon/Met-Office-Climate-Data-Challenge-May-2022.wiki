@@ -1,6 +1,6 @@
-1. **What is a hackathon??**
+1. **What is a hackathon?**
 
-Hackathons have become a popular way over the past decade for groups of people from many different organisations, institutions and even countries to get together to work towards a common goal. See this page on our wiki for more details [**link to last page**]
+Hackathons have become a popular way over the past decade for groups of people from many different organisations and institutions to get together to work towards a common goal. The way of working in a Hackathon promotes networking and problem solving in ways that may be new to you, allowing for you to gain new skills and connections whilst whilst solving exciting problems. For more information please see 
 
 
 2. **What is our target audience?**
