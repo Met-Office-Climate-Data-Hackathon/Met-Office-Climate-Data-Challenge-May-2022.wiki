@@ -43,7 +43,7 @@ To follow
 
 9. **What communications platform will we be using?**
 
-MS Teams and Github. See IT Requirements pages.
+MS Teams and Github. [See IT Requirements pages](https://github.com/Met-Office-Climate-Data-Hackathon/Met-Office-Climate-Data-Challenge-May-2022/wiki/IT-Requirements).
 
 
 10. **I’m stuck, who can help me?**
