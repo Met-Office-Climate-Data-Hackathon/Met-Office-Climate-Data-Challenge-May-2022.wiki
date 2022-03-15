@@ -1,1 +1,0 @@
-# List of Delivery Partners and their experts for Climate Data Challenge
