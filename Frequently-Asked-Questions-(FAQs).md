@@ -1,6 +1,6 @@
 1. **What is a hackathon?**
 
-Hackathons have become a popular way over the past decade for groups of people from many different organisations and institutions to get together to work towards a common goal. The way of working in a Hackathon promotes networking and problem solving in ways that may be new to you, allowing for you to gain new skills and connections whilst whilst solving exciting problems. For more information please see 
+Hackathons have become a popular way over the past decade for groups of people from many different organisations and institutions to get together to work towards a common goal. The way of working in a Hackathon promotes networking and problem solving in ways that may be new to you, allowing for you to gain new skills and connections whilst whilst solving exciting problems. For more information please see [this page](https://github.com/Met-Office-Climate-Data-Hackathon/Met-Office-Climate-Data-Challenge-May-2022/wiki/What-is-a-hackathon%3F).
 
 
 2. **What is our target audience?**
