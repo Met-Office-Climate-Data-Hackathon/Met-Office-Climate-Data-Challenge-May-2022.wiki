@@ -10,7 +10,7 @@ Hackathons have become a popular way over the past decade for groups of people f
 * Any colleague from our partner institutions who has a passion for problem solving and understanding our climate
 
 
-3. **What types of roles do we want at our Climate Data Challenge**
+3. **What types of roles do we want at our Climate Data Challenge?**
 
 While hackathons typically attract software engineers, data scientists and scientists, we believe everyone has a part to play. So, if you have a passion for climate science, or are particularly interested in one of the topics above and feel that you have relevant skills or knowledge, then please sign up and we will look forward to seeing what you create!
 
