@@ -1,0 +1,3 @@
+We are keen that people are able to share their experiences of the Climate Data Challenge, for example on social media such as LinkedIn or Twitter. Whilst all the data used during the event is likely to be in the public domain, please be aware of the potentially sensitive nature of the challenges. We ask that participants be mindful of this and refrain from posting results until we have had clearance from those organisations who have set the challenges.
+
+After the event has concluded we may send out a brief survey to understand your experience and what we might improve for future events hosted by the Met Office, in the case of this happening we will let you know how you will access/respond to such a survey in due time.
