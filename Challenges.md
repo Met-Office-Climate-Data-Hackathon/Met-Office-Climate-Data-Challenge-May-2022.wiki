@@ -8,7 +8,7 @@ Studies have revealed correlations between climate change and violent crimes. In
 **How will climate change impact crime in the UK?**
 
 ## Challenge question
-** How will climate change impact crime in the UK?**
+**How will climate change impact crime in the UK?**
 Sub-questions:
 1. What will crime look like in the future, e.g. what types of crime (violent?) 
 2. Will climate change cause more crime, or less crime? Or more violent crime? 
