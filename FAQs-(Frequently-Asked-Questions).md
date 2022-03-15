@@ -54,7 +54,7 @@ MS Teams and Github. See IT Requirements pages.
 
 11. **Who owns the Intellectual Property of any work created during this event?**
 
-See section on IP and please inform us by email to climatedatachallenge@metoffice.gov.uk of any pre-existing IP and we will keep a log. We can also add to this log as we move through the event.
+See [section on IP](https://github.com/Met-Office-Climate-Data-Hackathon/Met-Office-Climate-Data-Challenge-May-2022/wiki/Principles-of-engagement-&-IPR) and please inform us by email to climatedatachallenge@metoffice.gov.uk of any pre-existing IP and we will keep a log. We can also add to this log as we move through the event.
 
 
 12. What is the maximum number of attendees for this event?
@@ -62,5 +62,5 @@ See section on IP and please inform us by email to climatedatachallenge@metoffic
 
 We are aiming for approximately 100 participants from across the Met Office and the MOAP Universities, however this can be re-evaluated in the event of greater interest in the event
 
-13. What are the data licencing arrangements for data downloaded for the hackathon?
+
 
