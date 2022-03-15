@@ -8,4 +8,9 @@ https://twitter.com/metoffice/status/1067048526268547072
 # What information do the UK Climate Projections provide?
 For a quick tour of what information is available in UKCP, watch these:
 
-(https://www.youtube.com/watch?v=IiiZjGF6JZc)[What information is availble from UKCP?]
+[What are the UK Climate Projections?](https://www.youtube.com/watch?v=IiiZjGF6JZc)
+
+[How were UKCP produced?](https://www.youtube.com/watch?v=Cn_0tVqzF-Y)
+
+You may also find the following slideset and infographics useful:
+https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021.wiki.git
