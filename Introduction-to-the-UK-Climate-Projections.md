@@ -3,6 +3,6 @@ The UK Climate Projections (UKCP) provides the most up-to-date assessment of how
 
 Watch the following for a quick introduction to UKCP published during its launch in November 2018.
 
-**(LINKS)**
+https://twitter.com/metoffice/status/1067048526268547072
 
 # Following sections...
