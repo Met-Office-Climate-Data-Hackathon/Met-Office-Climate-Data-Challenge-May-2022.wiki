@@ -1,15 +1,4 @@
 # AON Challenges
-AON have put forward two challenge themes...
-# 1. Real-time event return period
-## Problem statement
-**Refine problem statement**
-
-## Challenge question
-**For a given weather/climate hazard, can we use a combination of forecast and observation data to get an estimation for the return period, using re-analysis and climate data to benchmark that return period?**
-### Sub-questions:
-* How will that return period vary on the base period chosen? Can we use global climate model data to create a longer base period?
-* How do we communicate uncertainty in the return period and the forecasts, specifically how that uncertainty changes with forecast lead time?
-* Geographic scope – UK, Europe or globa
 
 # A hot and violent world - climate change, crime and justice. (Ministry of Justice)
 ## Problem statement
