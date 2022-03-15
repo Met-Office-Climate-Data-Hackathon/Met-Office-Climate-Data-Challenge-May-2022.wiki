@@ -41,7 +41,7 @@ Pre event concluding remarks video
 2. Can we use climate data to estimate the significance of extreme weather events (such as recent windstorms Dudley, Eunice and Franklin) in real-time?
 
 # Outputs
-The climate data challenge may produce new tools or approaches that could contribute to future communication of climate data, quantification of risk or building of resilience. Whilst the time span of the challenge means these would be early stage ideas, it may be possible to explore some of the most promising and relevant ideas further.
+The outputs of the Climate Data Challenge hackathon could take any number of forms including visualisations, analysis, literature reviews, written guidance, or even a reformulation of the posed question that better reflects the potential research area of interest – ultimately a successful output will reflect some form of “new thinking” in the field of climate data science. Whilst the time span of the challenge means these would be early stage ideas, it may be possible to explore some of the most promising and relevant ideas further and we encourage you to take any work you have completed and feel passionate about further and see where it can lead you!
 
 # Equality, Diversity & Inclusion
 Our aim is to run an inclusive event where everyone involved feels welcomed, represented, included, safe, and that their differences and contributions are recognised and valued. If you or anyone in your team have any accessibility requirements, then please let us know.
