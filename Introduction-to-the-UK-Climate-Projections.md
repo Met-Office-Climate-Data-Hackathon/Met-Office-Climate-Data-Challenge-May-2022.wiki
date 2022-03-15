@@ -6,4 +6,6 @@ Watch the following for a quick introduction to UKCP published during its launch
 https://twitter.com/metoffice/status/1067048526268547072
 
 # What information do the UK Climate Projections provide?
-https://www.youtube.com/watch?v=IiiZjGF6JZc
+For a quick tour of what information is available in UKCP, watch these:
+
+(https://www.youtube.com/watch?v=IiiZjGF6JZc)[What information is availble from UKCP?]
