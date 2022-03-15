@@ -35,7 +35,7 @@ Pre event concluding remarks video
 # Preparatory tasks for participants
 
 # Themes
-The specific challenges set for this years climate data hackathon can be found [here](https://github.com/Met-Office-Climate-Data-Hackathon/Met-Office-Climate-Data-Challenge-May-2022/wiki/Challenges), as set by [Aon] and the [Ministry of Justice]. The general themes we are interested for you to explore in your work during this event are found below:
+The specific challenges set for this years climate data hackathon can be found [here](https://github.com/Met-Office-Climate-Data-Hackathon/Met-Office-Climate-Data-Challenge-May-2022/wiki/Challenges), as set by [Aon] and the [Ministry of Justice](https://www.gov.uk/government/organisations/ministry-of-justice). The general themes we are interested for you to explore in your work during this event are found below:
 1. How will climate change impact crime in the UK? 
 
 2. What are the implications of a changing climate on the Ministry of Justice's prison farms?
