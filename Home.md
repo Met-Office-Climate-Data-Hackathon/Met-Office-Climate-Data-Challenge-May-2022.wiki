@@ -35,10 +35,14 @@ Pre event concluding remarks video
 # Preparatory tasks for participants
 
 # Themes
-
+The specific challenges set for this years climate data hackathon can be found [here], as set by [Aon] and the [Ministry of Justice]. The general themes we are interested for you to explore in your work during this event are found below:
 1. How will climate change impact crime in the UK? 
 
-2. Can we use climate data to estimate the significance of extreme weather events (such as recent windstorms Dudley, Eunice and Franklin) in real-time?
+2. What are the implications of a changing climate on the Ministry of Justice's prison farms?
+
+3. Can we use climate data to estimate the significance of extreme weather events (such as recent windstorms Dudley, Eunice and Franklin) in real-time?
+
+4. How can we use machine learning techniques to improve representation of extremes in climate models?
 
 # Outputs
 The outputs of the Climate Data Challenge hackathon could take any number of forms including visualisations, analysis, literature reviews, written guidance, or even a reformulation of the posed question that better reflects the potential research area of interest – ultimately a successful output will reflect some form of “new thinking” in the field of climate data science. Whilst the time span of the challenge means these would be early stage ideas, it may be possible to explore some of the most promising and relevant ideas further and we encourage you to take any work you have completed and feel passionate about further and see where it can lead you!
