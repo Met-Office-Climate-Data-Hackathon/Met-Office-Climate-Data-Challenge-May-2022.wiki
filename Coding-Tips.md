@@ -16,10 +16,10 @@ conda env setup --file requirements.yml
 ### Platforms
 Depending on what you may be familiar with, there are different platforms on which you can set up this coding environment, including:
 
-*windows/linux/mac desktop/laptop/VM - Install conda and the enviroment in the standard way described above.
-*JASMIN (accesible to those from academic/research instituitions - See Getting started guide.
-*Cloud: AWS Sagemaker - Getting Started
-*Cloud: Azure ML - Getting Started
+* Windows/Linux/Mac desktop/laptop/VM - Install conda and the enviroment in the standard way described above.
+* JASMIN (accesible to those from academic/research instituitions - See Getting started guide.
+* Cloud: AWS Sagemaker - Getting Started
+* Cloud: Azure ML - Getting Started
 
 # Dealing with climate data
 ## "Gotchas" - common issues with using climate model data
