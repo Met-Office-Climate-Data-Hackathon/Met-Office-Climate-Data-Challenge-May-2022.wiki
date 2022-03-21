@@ -6,6 +6,7 @@ Hackathons have become a popular way over the past decade for groups of people f
 2. **What is our target audience?**
 
 * Science, technology, engineering, industry and other collaborators who will make valuable contributions to the climate data challenge
+* Those interested in enabling the translation of world-class climate science into usable and useful tools and information for Met Office stakeholders
 * Policy and decision makers who would benefit from understanding what new tools and approaches could achieve, and some of the challenges faced due to a changing climate in the UK
 * Any colleague from our partner institutions who has a passion for problem solving and understanding our climate
 
