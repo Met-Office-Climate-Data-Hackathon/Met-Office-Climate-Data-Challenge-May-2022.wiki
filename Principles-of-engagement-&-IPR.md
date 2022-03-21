@@ -1,4 +1,4 @@
-The Met Office Climate Data Challenge seeks to bring together individuals from different backgrounds to explore how UKCP and other climate data could be used to improve the UK’s resilience in a changing climate. [**INSERT SOMETHING SPECIFIC TO THIS HACKATHON**]
+The Met Office Climate Data Challenge seeks to bring together individuals from different backgrounds to explore how UKCP and other climate data could be used to improve the UK’s resilience in a changing climate. In this Hackathon we will be **exploring the links between climate and crime** as well as **providing historical context to extreme events in real-time**.
 
 The purpose of the following is to define the “rules of engagement” to help foster innovation and creativity and to protect the contributions of participants. To achieve this, we wish to define ownership and use of any intellectual property (IP) generated during the process, and the short-term option for the Met Office to take forward ideas to the next stage.
 
