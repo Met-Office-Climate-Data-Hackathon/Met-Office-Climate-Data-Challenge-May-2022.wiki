@@ -33,7 +33,7 @@ other experts that could join you?
 
 7. **Can I pass the invite along?**
 
-Yes, please do but only to colleagues from [Met Office Academic Partnership Universities](https://www.metoffice.gov.uk/research/approach/collaboration/partnership) ?
+Yes, please do but only to colleagues from [Met Office Academic Partnership Universities](https://www.metoffice.gov.uk/research/approach/collaboration/partnership).
 
 
 8. **Is there an agenda/timings?**
