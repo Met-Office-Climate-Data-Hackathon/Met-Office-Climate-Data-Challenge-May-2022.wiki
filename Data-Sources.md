@@ -1,6 +1,3 @@
-# Contents
-(Links to each section)
-
 # Data security and licencing
 * Participants may use their own datasets or source publicly available datasets.
 * You can find below a list of datasets relevant to the Hackathon challenges. Many of these are open datasets.
