@@ -32,6 +32,8 @@ You can find information on how to access the UKCP datasets in [Guidance on Data
 
 In summary, the following information is available:
 
+Note you can find a details of other datasets and climate variables [here](https://www.metoffice.gov.uk/research/climate/maps-and-data/data/haduk-grid/datasets)
+
 | **Dataset Name**                        | **Description**                                                                                                                          | **Link to CEDA Archive Record**                                                     |
 |-----------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
 | HadUK-Grid                              | Observations for the UK up to 2019                                                                                                       | [HadUK-Grid at 5km](https://catalogue.ceda.ac.uk/uuid/2fd7c824e7e549809c1bc6a128ad74db)                                                                |
