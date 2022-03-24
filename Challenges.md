@@ -1,4 +1,4 @@
-# AON Challenges
+# AON
 
 # Ministry of Justice
 ## 1 - MoJ Challenge \#1
