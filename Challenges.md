@@ -3,7 +3,7 @@
 # Two challenges from the Ministry of Justice
 # 1 - A hot and violent world - climate change, crime and justice.
 
-<iframe src='https://view.officeapps.live.com/op/embed.aspx?src=[https://github.com/Met-Office-Climate-Data-Hackathon/Met-Office-Climate-Data-Challenge-May-2022/blob/3de652ef93bf5f5084a8a22a3517429718885934/MOJ%20-%20Climate%20change%20and%20crime.pptx]' width='100%' height='600px' frameborder='0'>
+![A powerpoint presentation from the MoJ about their first challenge](https://github.com/Met-Office-Climate-Data-Hackathon/Met-Office-Climate-Data-Challenge-May-2022/blob/616b16dabb210c0b36063ec737e5fc8b989de3c2/MOJ%20-%20Climate%20change%20and%20crime.pdf)
 
 
 ## Problem statement
