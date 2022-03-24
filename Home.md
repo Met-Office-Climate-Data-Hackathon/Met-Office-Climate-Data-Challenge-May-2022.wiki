@@ -10,27 +10,11 @@ Welcome to the Met Office Climate Data Challenge!
 # Main event details
 ## Wednesday 4th May 2022 - Day 1
 
-| Time | Activity | Notes |
-|------|----------|-------|
-|      |          |       |
-|      |          |       |
-|      |          |       |
-|      |          |       |
-
-## Thursday 5th May 2022 - Day 2
-
-| Time | Activity | Notes |
-|------|----------|-------|
-|      |          |       |
-|      |          |       |
-|      |          |       |
-|      |          |       |
+Time table for main event to follow shortly.
 
 # Pre-event details
 
-Pre event introduction video
-
-Pre event concluding remarks video
+More information to follow shortly.
 
 # Preparatory tasks for participants
 
