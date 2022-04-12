@@ -1,7 +1,7 @@
 We have two organisations that have provided exciting challenge themes!
 
 # Ministry of Justice
-## How will changing climate impact crime and justice in the UK?
+## How will a changing climate impact crime and justice in the UK?
 [A Hot and Violent World - Climate Change, Crime and Justice.](https://github.com/Met-Office-Climate-Data-Hackathon/Met-Office-Climate-Data-Challenge-May-2022/blob/616b16dabb210c0b36063ec737e5fc8b989de3c2/MOJ%20-%20Climate%20change%20and%20crime.pdf)
 
 ## How will climate change impact food security in prisons?
