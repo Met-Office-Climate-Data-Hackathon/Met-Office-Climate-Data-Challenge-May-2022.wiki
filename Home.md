@@ -4,8 +4,8 @@ Welcome to the Met Office Climate Data Challenge!
 
 | Event                             | Purpose                                                                                                   | Date          | Time |
 |-----------------------------------|-----------------------------------------------------------------------------------------------------------|---------------|------|
-| Pre-Hackathon event               | To meet the challenge setters (Ministry of Justice and AON), put forward your ideas of ways to address the challenges and form groups for the main event | 28 April 2022 | TBC  |
-| Met Office Climate Data Challenge | Main hackathon event                                                                                      | 4-5 May 2022  | TBC  |
+| Pre-Hackathon event               | To meet the challenge setters (Ministry of Justice and AON), put forward your ideas of ways to address the challenges and form groups for the main event | 28 April 2022 | 10:00-12:00  |
+| Met Office Climate Data Challenge | Main hackathon event                                                                                      | 4-5 May 2022  | 09:00-17:00 |
 
 
 # Pre-event details
