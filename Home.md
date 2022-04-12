@@ -25,9 +25,9 @@ The specific challenges set for this years climate data hackathon can be found [
 
 2. What are the implications of a changing climate on the Ministry of Justice's prison farms?
 
-3. The return period of hazardous weather/climate events - this will better inform the insurance sector of how to prepare for hazardous events.
+3. Providing historical context to an event in real time.
 
-4. In a future climate scenario, what is the bigger driver of change – the change in the hazard or the change in the exposure?
+4. Understanding drivers of uncertainty in future loss projections.
 
 # Outputs
 The outputs of the Climate Data Challenge hackathon could take any number of forms including visualisations, analysis, literature reviews, written guidance, or even a reformulation of the posed question that better reflects the potential research area of interest – ultimately a successful output will reflect some form of “new thinking” in the field of climate data science. Whilst the time span of the challenge means these would be early stage ideas, it may be possible to explore some of the most promising and relevant ideas further and we encourage you to take any work you have completed and feel passionate about further and see where it can lead you!
