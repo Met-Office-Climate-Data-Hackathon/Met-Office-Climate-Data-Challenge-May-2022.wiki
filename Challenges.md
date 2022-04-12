@@ -9,6 +9,6 @@ We have two organisations that have provided exciting challenge themes!
 
 
 # AON
-** Providing historical context to an event in real time and understanding drivers of uncertainty in future loss projections **
+**Providing historical context to an event in real time and understanding drivers of uncertainty in future loss projections**
 
 [To find out about these challenges, click here!](https://github.com/Met-Office-Climate-Data-Hackathon/Met-Office-Climate-Data-Challenge-May-2022/blob/e7f4eb015a1f1cdca3aecc4715345d3a9bebdd9d/Aon%20Projects.pdf)
