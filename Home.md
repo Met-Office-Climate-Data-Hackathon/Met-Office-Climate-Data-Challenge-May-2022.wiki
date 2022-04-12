@@ -17,7 +17,6 @@ More information to follow shortly.
 
 Time table for main event to follow shortly.
 
-# Preparatory tasks for participants
 
 # Themes
 The specific challenges set for this years climate data hackathon can be found [here](https://github.com/Met-Office-Climate-Data-Hackathon/Met-Office-Climate-Data-Challenge-May-2022/wiki/Challenges), as set by [Aon](https://www.aon.com/unitedkingdom/default.jsp) and the [Ministry of Justice](https://www.gov.uk/government/organisations/ministry-of-justice). The general themes we are interested for you to explore in your work during this event are found below:
