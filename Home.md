@@ -30,7 +30,7 @@ The specific challenges set for this years climate data hackathon can be found [
 4. Understanding drivers of uncertainty in future loss projections.
 
 # Outputs
-The outputs of the Climate Data Challenge hackathon could take any number of forms including visualisations, analysis, literature reviews, written guidance, or even a reformulation of the posed question that better reflects the potential research area of interest – ultimately a successful output will reflect some form of “new thinking” in the field of climate data science. Whilst the time span of the challenge means these would be early stage ideas, it may be possible to explore some of the most promising and relevant ideas further and we encourage you to take any work you have completed and feel passionate about further and see where it can lead you!
+The outputs of the Climate Data Challenge hackathon could take any number of forms including visualisations, analysis, literature reviews, written guidance, or even a reformulation of the posed question that better reflects the potential research area of interest – ultimately a successful output will reflect some form of “new thinking” in the field of climate data science. Whilst the time span of the challenge means these would be early stage ideas, it may be possible to explore some of the most promising and relevant ideas further and we encourage you to take any work you have completed further and see where it can lead you!
 
 # Equality, Diversity & Inclusion
 Our aim is to run an inclusive event where everyone involved feels welcomed, represented, included, safe, and that their differences and contributions are recognised and valued. If you or anyone in your team have any accessibility requirements, then please let us know.
