@@ -37,6 +37,7 @@ Depending on what you may be familiar with, there are different platforms on whi
 * **Some variables are not normally distributed** such as precipitation and evaporation (although their anomalies/changes compared to a baseline are). This means that you can't use statisical analysis such as Student T-Test without some processing of the data, e.g. transforming the data.
 
 ## Jupyter notebook examples
+For examples of how to load climate data and use some basic analysis methods, we refer you to [this repository](https://github.com/Met-Office-Climate-Data-Hackathon/Example-notebooks/tree/main/notebooks) of example notebooks created for a previous hackathon.
 ### Python examples
 
 ### R Example
