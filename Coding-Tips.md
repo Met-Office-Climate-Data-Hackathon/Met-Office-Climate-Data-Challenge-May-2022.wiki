@@ -1,5 +1,3 @@
-# Contents
-Link to sections in this page
 
 # Setting up GitHub
 * [Getting started with GitHub](https://docs.github.com/en/get-started)
