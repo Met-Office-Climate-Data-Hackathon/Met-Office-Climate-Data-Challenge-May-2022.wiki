@@ -39,5 +39,10 @@ Depending on what you may be familiar with, there are different platforms on whi
 ## Jupyter notebook examples
 For examples of how to load climate data and use some basic analysis methods, we refer you to [this repository](https://github.com/Met-Office-Climate-Data-Hackathon/Example-notebooks/tree/main/notebooks) of example notebooks created for a previous hackathon.
 ### Python examples
+* [Example 1](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/blob/main/notebooks/example_1_ukcp_with_iris.ipynb): Reading, analysing and plotting UK Climate Projections data using Python package Iris.
+* [Example 2](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/blob/main/notebooks/example_2_ukcp_with_xarray.ipynb): Reading, analysing and plotting UK Climate Projections data using Python package xarray.
+* [Example 3](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/blob/main/notebooks/example_3_downloading_uk_climate_projections_data.ipynb): Different ways to download UK Climate Projections datasets.
+* [Example 4](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/blob/main/notebooks/example_4_xclim_demonstration_with_xarray.ipynb): A demonstration of the Python package xclim which calculates indices related to mean, minimum and maximum daily temperature, daily precipitation etc..
 
 ### R Example
+* [Example 5](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/blob/main/notebooks/example_5_ukcp_with_R.md) Reading, analysing and plotting UK Climate Projections data using R
