@@ -18,14 +18,8 @@ More information to follow shortly.
 Time table for main event to follow shortly.
 
 
-# Themes
-The specific challenges set for this years climate data hackathon can be found [here](https://github.com/Met-Office-Climate-Data-Hackathon/Met-Office-Climate-Data-Challenge-May-2022/wiki/Challenges), as set by [Aon](https://www.aon.com/unitedkingdom/default.jsp) and the [Ministry of Justice](https://www.gov.uk/government/organisations/ministry-of-justice). The general themes we are interested for you to explore in your work during this event are found below:
-
-* How will changing climate impact crime and justice in the UK?
-* How will climate change impact food security in prisons?
- 
-* Providing historical context to an event in real time
-* Understanding drivers of uncertainty in future loss projections
+# The themes for this hackathon will be crime & justice as well as insurance & risk
+The specific challenges set for this years climate data hackathon can be found [here](https://github.com/Met-Office-Climate-Data-Hackathon/Met-Office-Climate-Data-Challenge-May-2022/wiki/Challenges), as set by [Aon](https://www.aon.com/unitedkingdom/default.jsp) and the [Ministry of Justice](https://www.gov.uk/government/organisations/ministry-of-justice).
 
 # Outputs
 The outputs of the Climate Data Challenge hackathon could take any number of forms including visualisations, analysis, literature reviews, written guidance, or even a reformulation of the posed question that better reflects the potential research area of interest – ultimately a successful output will reflect some form of “new thinking” in the field of climate data science. Whilst the time span of the challenge means these would be early stage ideas, it may be possible to explore some of the most promising and relevant ideas further and we encourage you to take any work you have completed further and see where it can lead you!
