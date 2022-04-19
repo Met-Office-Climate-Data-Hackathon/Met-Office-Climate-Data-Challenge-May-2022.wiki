@@ -18,7 +18,7 @@ More information to follow shortly.
 Time table for main event to follow shortly.
 
 
-# Two themes - crime & justice; insurance & risk
+# Themes - crime & justice; insurance & risk
 
 The specific challenges set for this years climate data hackathon can be found [here](https://github.com/Met-Office-Climate-Data-Hackathon/Met-Office-Climate-Data-Challenge-May-2022/wiki/Challenges), as set by [Aon](https://www.aon.com/unitedkingdom/default.jsp) and the [Ministry of Justice](https://www.gov.uk/government/organisations/ministry-of-justice).
 
