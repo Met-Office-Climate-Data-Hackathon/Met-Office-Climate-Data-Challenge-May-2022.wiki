@@ -10,7 +10,16 @@ Welcome to the Met Office Climate Data Challenge!
 
 # Pre-event details
 
-More information to follow shortly.
+Those who have registered for the event will have been sent Microsoft Teams invites to join the pre-event. The intention is to run this in a hybrid format where participants from their respective organisations can gather together and join the online call, offering some virtual and in-person aspects.
+
+| Time | Session |
+|---|---|
+| 10:00 | Introduction |
+| 10:10 | Inspirational speakers |
+| 10:20 | Challenges (5 mins per challenge) |
+| 10:45 | Breakout rooms |
+| 11:45 | Return to main room |
+| 12:00 | Session close and optional Gathertown social |
 
 # Main event details
 ## Wednesday 4th - Thursday 5th May 2022
