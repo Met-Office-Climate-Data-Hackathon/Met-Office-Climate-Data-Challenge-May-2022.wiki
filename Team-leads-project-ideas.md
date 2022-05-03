@@ -16,4 +16,8 @@ During the pre-event, teams were formed with plans to address each of the challe
 
 ## Providing historical context to an extreme event in real-time
 
+| Team lead | Blurb |
+|:---:|---|
+| Faye Watt | Briefly we aim to develop a proof of concept/visualisation that uses probabilistic forecast data in combination with look-up tables to provide an estimate of the event return period, spatial coverage, and severity (using scenarios as a communication tool). More details can be found [here](https://docs.google.com/document/d/1ocDuQWdPbRrBUg4udG5B84PQWHvSRWDzzbtRQMsSQQ8/edit).
+
 ## Understanding drivers of uncertainty in future loss projections
