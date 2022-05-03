@@ -4,7 +4,7 @@ During the pre-event, teams were formed with plans to address each of the challe
 
 | Team lead | Blurb |
 |:---:|---|
-| Michael Angus **Team 1A** | Identify patterns of seasonal/past variability in crime apply this to future climate projections. |
+| Michael Angus **(Team 1A)** | Identify patterns of seasonal/past variability in crime apply this to future climate projections. |
 | Isabel Rushby **(Team 1B)** | We want to explore the impact of climate change on forms of social inequality which can lead to increased crime rates. Climate change affects some demographics more than others and if our society becomes more unequal then higher crime rates may be seen, and this may be exacerbated due to specific weather events. |
 | Susan Sun **(Team 1C)** | A review of courtroom temperatures and the impacts on decisions, comfort and behaviour of participants in the justice process. |
 
