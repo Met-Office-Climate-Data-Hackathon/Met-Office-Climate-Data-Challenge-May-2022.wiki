@@ -1,4 +1,4 @@
-During the pre-event, teams were formed with plans to address each of the challenge questions. 
+During the pre-event, teams were formed with plans to address each of the challenge questions.
 
 ## How will a changing climate impact crime and justice in the UK?
 
