@@ -4,7 +4,7 @@ Team 1A:
 
 [Team 1B](https://github.com/Met-Office-Climate-Data-Hackathon/Met-Office-Climate-Data-Challenge-May-2022/tree/feature/crime-climate-inequality-ir)
 
-Team 1C:
+[Team 1C](https://github.com/mo-gregmunday/climate-data-challenge-22)
 
 [Team 2A](https://github.com/Met-Office-Climate-Data-Hackathon/Met-Office-Climate-Data-Challenge-May-2022/tree/Team2A_PrisonFoodSecurity)
 
